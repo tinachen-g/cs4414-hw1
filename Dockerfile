@@ -1,3 +1,6 @@
+# syntax=docker/dockerfile:1.6
+ARG TARGETPLATFORM
+ARG TARGETARCH
 FROM ubuntu:22.04
 
 
